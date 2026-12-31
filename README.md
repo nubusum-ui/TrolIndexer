@@ -4,7 +4,7 @@
 
 Akıllı SEO ve indeks yönetim merkezi / Intelligent SEO & indexing management platform
 
-**[🚀 Uygulamayı aç / Open app](https://trolindexer-6k7f5myqla-ew.a.run.app/)** · **[📖 Resmî site ve rehberler / Official website](https://trolindexer.blogspot.com/)** · **[💬 Geri bildirim / Feedback](https://github.com/nubusum-ui/TrolIndexer/issues)**
+**[🚀 Uygulamayı aç / Open app](https://trolindexer-6k7f5myqla-ew.a.run.app/)** · **[📖 Resmî site ve rehberler / Official website](https://trolindexer.blogspot.com/)** · **[📚 Wiki / Knowledge hub](https://github.com/nubusum-ui/TrolIndexer/wiki)** · **[💬 Geri bildirim / Feedback](https://github.com/nubusum-ui/TrolIndexer/issues)**
 
 > v1.0.0 — 31 Aralık 2026 / December 31, 2026 · Web / PWA
 
@@ -28,19 +28,19 @@ Aşağıdaki katalog modüllerin amaçlarını gösterir. Veri ve işlem kapsam�
 | Site Manager | Site envanteri / Site inventory |
 | Index Doctor | İndeks durumu ve keşif sorunları / Indexing diagnostics |
 | SEO Doctor | Teknik SEO / Technical SEO diagnostics |
-| Blogger Doctor | Blogger'a özgü kontroller / Blogger checks |
+| Blogger Doctor | Tema ve yayın ayarları / Theme and publishing settings |
 | Content Doctor | İçerik analizi / Content analysis |
-| AdSense Doctor | Yayıncı site hazırlığı / Publisher site readiness |
+| AdSense Doctor | Reklam yerleşimi ve uyum / Ad placement and compliance |
 | Speed Doctor | Performans incelemesi / Performance diagnostics |
 | Link Doctor | İç ve dış bağlantılar / Internal and external links |
 | Webmaster Connect | Webmaster araçları bağlantıları / Webmaster integrations |
-| SEO Connect | SEO veri kaynakları / SEO data integrations |
+| SEO Connect | SEO iş birlikleri / SEO collaborations |
 | TrolGrowth | Görünürlük ve büyüme takibi / Visibility and growth |
-| TrolGuard | Site sağlığı ve koruma kontrolleri / Site protection checks |
-| TrolConnect | Bağlantı ve entegrasyon yönetimi / Integration management |
-| TrolTrace | Takip ve raporlama / Tracking and reporting |
+| TrolGuard | Erişim güvenliği / Access security |
+| TrolConnect | Topluluk / Community |
+| TrolTrace | İşlem kayıtları / Activity logs |
 | Support Center | Yardım ve destek / Help and support |
-| Service Center | Hizmet yönetimi / Service management |
+| Service Center | Uzman hizmetleri / Expert services |
 | Campaign Center | Kampanya yönetimi / Campaign management |
 | Control Center | Merkezi uygulama ayarları / Central settings |
 | System Health | Sistem durumu / System health |
