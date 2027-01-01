@@ -53,6 +53,18 @@ Aşağıdaki katalog modüllerin amaçlarını gösterir. Veri ve işlem kapsam�
 4. Sonuçları veri kaynağı, kontrol tarihi ve doğrulama durumuyla birlikte değerlendirin.
 5. Yeni kılavuz ve makaleler için [resmî TrolIndexer sitesini](https://trolindexer.blogspot.com/) takip edin.
 
+## Ücretsiz rehberler / Free guides
+
+Resmî blogda 20 kategoride 20 Türkçe başlangıç rehberi yayında. Makaleler doğrudan resmî blogda açılır / Read the original Turkish guides on our official blog.
+
+- [TrolIndexer nedir, nasıl kullanılır? / Getting started](https://trolindexer.blogspot.com/2026/12/trolindexer-nedir-nasl-kullanlr.html)
+- [Google yazımı neden indekslemiyor? / Why is my post not indexed?](https://trolindexer.blogspot.com/2026/12/google-yazm-neden-indekslemiyor-url.html)
+- [Mobil PageSpeed puanı neden düşük? / Why is mobile PageSpeed low?](https://trolindexer.blogspot.com/2026/12/mobil-pagespeed-puan-neden-dusuk-lcp.html)
+- [Google tıklamaları neden düştü? / Why did search clicks drop?](https://trolindexer.blogspot.com/2026/12/google-tklamalar-neden-dustu-search.html)
+- [UTM linki nasıl oluşturulur? / How to create a UTM link](https://trolindexer.blogspot.com/2026/12/utm-linki-nasl-olusturulur-blog-ve.html)
+
+**[Tüm 20 rehber / All 20 guides](https://github.com/nubusum-ui/TrolIndexer/wiki#rehber-dizini--guide-index)**
+
 ## v1.0.0 sürüm notları
 
 İlk canlı sürüm güncellemesi: **31 Aralık 2026**.
@@ -89,7 +101,7 @@ Please use [GitHub Issues](https://github.com/nubusum-ui/TrolIndexer/issues) for
 
 ## Ekosistem / Ecosystem
 
-- [TrolIndexer resmi sitesi](https://trolindexer.blogspot.com/) — ürün bilgileri ve yayınlanacak rehberler.
+- [TrolIndexer resmi sitesi](https://trolindexer.blogspot.com/) — ürün bilgileri ve yayımlanmış rehberler.
 - [TrolIndexer canlı uygulaması](https://trolindexer-6k7f5myqla-ew.a.run.app/) — actual application.
 - [TrolBotApp](https://trolbotapp.blogspot.com/) — sponsor ve kardeş ürün / sponsor and related product.
 - [TrolBot GitHub](https://github.com/nubusum-ui/mexc-oto-trading-bot) — product documentation.
